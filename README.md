@@ -1,76 +1,88 @@
-# 👋 Hi, I'm Tusher
+# Tusher | Flutter Engineer
 
-### Flutter Engineer | Mobile Application Developer 🇧🇩
+**Flutter Engineer | Cross-Platform Mobile Development | Clean Architecture**
 
-Flutter Engineer with **3 years of experience** building, publishing, and maintaining cross-platform applications for Android and iOS.
+Flutter Engineer with **3 years of professional experience** developing, publishing, and maintaining cross-platform mobile applications for Android and iOS.
 
-I focus on writing clean, scalable, and maintainable code, developing production-ready mobile experiences, and optimizing application performance.
+Experienced in building scalable application architectures, integrating backend services, optimizing performance, and maintaining production applications. Currently responsible for the ongoing development and maintenance of a live mobile application available on both Google Play and the Apple App Store.
 
-Currently maintaining a live production application across both Google Play and the Apple App Store.
-
----
-
-## 💼 About Me
-
-- 🚀 Building and maintaining production-ready Flutter applications.
-- 📱 Experience across EdTech, consumer deals, and agency projects.
-- 🏗️ Focused on Clean Architecture and scalable application design.
-- ⚡ Experienced in performance optimization and debugging.
-- 🔥 Working with Firebase, REST/GraphQL APIs, and backend integrations.
-- 🌱 Continuously exploring backend engineering and fintech technologies.
+Passionate about engineering reliable software, solving complex technical challenges, and delivering maintainable products.
 
 ---
 
-## 🛠️ Tech Stack
+## PROFESSIONAL PROFILE
+
+- **Experience:** 3 years in Flutter application development.
+- **Specialization:** Cross-platform Android & iOS development.
+- **Architecture:** Clean Architecture, MVVM, feature-based architecture.
+- **State Management:** Riverpod, BLoC, GetX.
+- **Backend Integration:** REST APIs, GraphQL, Firebase, Node.js.
+- **Performance:** Flutter DevTools, memory profiling, rebuild optimization, isolates.
+- **Production:** App Store publishing, CI/CD, Crashlytics, application maintenance.
+
+## TECHNICAL SKILLS
 
 **Languages & Frameworks**
 
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-**State Management & Architecture**
+**Architecture & State Management**
 
-![Riverpod](https://img.shields.io/badge/Riverpod-00BCD4?style=for-the-badge)
-![BLoC](https://img.shields.io/badge/BLoC-2196F3?style=for-the-badge)
-![GetX](https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-333333?style=for-the-badge)
+![Riverpod](https://img.shields.io/badge/Riverpod-00BCD4?style=flat-square)
+![BLoC](https://img.shields.io/badge/BLoC-2196F3?style=flat-square)
+![GetX](https://img.shields.io/badge/GetX-8A2BE2?style=flat-square)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-333333?style=flat-square)
 
-**Backend & Services**
+**Backend & Database**
 
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
-**Tools & Platforms**
+**Development Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Apple](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-
----
-
-## 📊 GitHub Analytics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mdtusher2018&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtusher2018&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mdtusher2018&theme=tokyonight&hide_border=true)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
 
 ---
 
-## 🤝 Let's Connect
+## AREAS OF EXPERTISE
 
-I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new opportunities.
-
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/shairfin-alamin-tusher-b15299264/)
-- 🐙 GitHub: [@mdtusher2018](https://github.com/mdtusher2018)
+- Scalable Flutter application architecture
+- Cross-platform application development
+- RESTful API and third-party integrations
+- Firebase Authentication, Analytics & Crashlytics
+- Application performance profiling and optimization
+- Memory management and asynchronous processing
+- App Store and Google Play deployment
+- Production debugging and long-term maintenance
 
 ---
 
-*Building scalable applications, one commit at a time. 🚀*
+## GITHUB STATISTICS
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mdtusher2018&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtusher2018&layout=compact&theme=github_dark&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mdtusher2018&theme=github-dark-blue&hide_border=true)
+
+---
+
+## CONNECT WITH ME
+
+**Tusher | Flutter Engineer**
+
+- LinkedIn: [Shairfin Alamin Tusher](https://www.linkedin.com/in/shairfin-alamin-tusher-b15299264/)
+- GitHub: [@mdtusher2018](https://github.com/mdtusher2018)
+
+---
+
+*Engineering reliable mobile experiences through clean code, thoughtful architecture, and continuous improvement.*
