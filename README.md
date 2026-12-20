@@ -1,4 +1,4 @@
-# Tusher | Flutter Engineer
+# Shairfin Alamin Tusher | Flutter Engineer
 
 **Flutter Engineer | Cross-Platform Mobile Development | Clean Architecture**
 
